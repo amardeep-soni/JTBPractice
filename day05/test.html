@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .nav {
+            background-color: red;
+            height: 80px;
+        }
+
+        .hero {
+            height: 80vh;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 200px;
+            /* background-color: gray; */
+            /* background: linear-gradient(135deg, rgb(235, 112, 112) 50%, rgb(123, 123, 248)); */
+            background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOYvQs_n_fIqfduy9oMhjkC2OQ5bZf2kUroJVvn8xq7dpvtyk42QMdGhLd&s=10") center center / cover no-repeat;
+            position: relative;
+        }
+
+        .hero::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            backdrop-filter: blur(3px);
+            pointer-events: none;
+        }
+
+        .left {
+            width: 60%;
+            z-index: 99;
+        }
+
+        .imageBox {
+            width: 150px;
+            height: 150px;
+            background-color: black;
+            border-radius: 50%;
+            position: relative;
+        }
+
+        .projectCard {
+            position: absolute;
+            bottom: -10px;
+            right: -20px;
+            z-index: 99;
+            background-color: white;
+            padding: 8px;
+            border-radius: 8px;
+        }
+
+        .statsCard {
+            background-color: white;
+            height: 150px;
+            width: 90%;
+            position: relative;
+            border-radius: 16px;
+            /* bottom: -80px; */
+            box-shadow: 4px 4px 8px 8px gray;
+            max-width: 1000px;
+            margin: auto;
+            margin-top: -80px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+    </div>
+
+    <div class="hero">
+        <div class="left">
+            <h1>Building clean, confident web experiences</h1>
+            <p>I'm Anup — a front-end developer in training from Janakpur, turning plain HTML and CSS into pages
+                that feel genuinely finished, not just functional.</p>
+        </div>
+        <div class="right">
+            <div class="imageBox">
+                <img src="ttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOYvQs_n_fIqfduy9oMhjkC2OQ5bZf2kUroJVvn8xq7dpvtyk42QMdGhLd&s=10"
+                    alt="">
+                <div class="projectCard">3 project shipped</div>
+            </div>
+        </div>
+    </div>
+    <div class="statsCard">
+
+    </div>
+</body>
+
+</html>

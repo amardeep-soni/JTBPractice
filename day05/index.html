@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .nav {
+            background-color: rgb(21, 21, 141);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 8px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 8px;
+            display: inline-block;
+        }
+
+        .nav a:hover {
+            background-color: rgb(56, 56, 142);
+        }
+
+        .nav button,
+        .hero button {
+            border: none;
+            background-color: white;
+            padding: 4px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            border: 1px solid black;
+            font-size: 16px;
+
+        }
+
+        .hero {
+            background-color: rgb(56, 56, 142);
+            color: white;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 8px 80px;
+            gap: 16px;
+        }
+
+        .hero .title {
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        .hero .desc {
+            text-align: center;
+        }
+
+        /* .hero button {
+            border: none;
+            background-color: white;
+            padding: 4px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            border: 1px solid black;
+            font-size: 16px;
+        } */
+
+        .hero button:hover {
+            background-color: rgb(56, 56, 142);
+            border: 1px solid white;
+            color: white;
+        }
+
+        table {
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        tr,
+        td,
+        th,
+        table {
+            border: none;
+            border: 1px solid black;
+            border-collapse: collapse;
+            /* border-bottom: 1px solid black; */
+        }
+
+        th,
+        td {
+            padding: 4px 16px;
+        }
+
+        table tr:first-child {
+            background-color: rgb(56, 56, 142);
+            color: white;
+        }
+
+        table tr:nth-child(2n) {
+            background-color: #d3d3d3;
+        }
+
+        table tr:last-child {
+            text-align: center;
+            background-color: rgb(56, 56, 142);
+            color: white;
+        }
+
+        .contact {
+            margin-top: 80px;
+        }
+
+        .contact form {
+            width: 300px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            font-size: 18px;
+            gap: 4px;
+
+            background-color: #d3d3d3a8;
+            padding: 16px;
+            border-radius: 8px;
+            color: white;
+        }
+
+        form label {}
+
+        form input,
+        form textarea {
+            border: 1px solid #aaaaaa;
+            padding: 6px 12px;
+            border-radius: 8px;
+            margin-bottom: 4px;
+        }
+
+        .submitBtn{
+            /* background-color: rgb(56, 56, 142); */
+            /* color: white; */
+            margin-top: 8px;
+            font-size: 18px;
+
+        }
+        .contact{
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="imgBox">Anup</div>
+        <div class="navItem">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Services</a>
+            <a href="">Contact</a>
+        </div>
+        <button>Contact</button>
+    </div>
+
+    <div class="hero">
+        <p class="title">Anup Soni</p>
+        <p class="desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit quas aut iure assumenda ipsam,
+            officia alias sapiente quo aliquam tempora.</p>
+        <button>Hire Me</button>
+    </div>
+
+    <div class="education">
+        <h2>My Education</h2>
+        <table>
+            <tr class="firstRow">
+                <th>s.n</th>
+                <th>Level</th>
+                <th>Division</th>
+                <th>GPA</th>
+                <th>break</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>SEE</td>
+                <td>1st division</td>
+                <td>3.2</td>
+                <td rowspan="5">break</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>SEE</td>
+                <td>1st division</td>
+                <td>3.2</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>SEE</td>
+                <td>1st division</td>
+                <td>3.2</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>SEE</td>
+                <td>1st division</td>
+                <td>3.2</td>
+            </tr>
+            <tr>
+                <td colspan="4">powered by xyz</td>
+            </tr>
+        </table>
+
+        <div class="contact">
+            <h2>Contact Me</h2>
+            <form action="">
+                <p style="font-size: 24px; font-weight: bold; margin-bottom: 16px;">schedule an appointment</p>
+                <label for="">Name</label>
+                <input type="text">
+                <label for="">email</label>
+                <input type="email">
+                <label for="">message</label>
+                <textarea name="" id=""></textarea>
+                <input class="submitBtn" type="submit" value="Submit">
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

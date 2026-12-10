@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="text">this is text</p>
+    <button onclick="btnClick()">Click me</button>
+
+    <script>
+        function btnClick() {
+            console.log("you click me");
+            let textEl = document.querySelector("#text");
+            textEl.innerText = "Welcome Govind!"
+            textEl.style.color = "brown"
+        }
+    </script>
+</body>
+
+</html>

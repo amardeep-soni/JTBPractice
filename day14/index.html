@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <style>
+        h1 {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>This is heading</h1>
+    <p id="para">this is paragraph</p>
+    <p class="bold">this is bold</p>
+    <div class="bold">this is paragraph bold</div>
+
+    <script>
+        let h1El = document.querySelector("h1");
+        console.log(h1El);
+        console.log(h1El.innerText);
+
+        let prarEl = document.querySelector("#para");
+        console.log(prarEl);
+        console.log(prarEl.innerText);
+
+        prarEl.innerText = "Welcome";
+        prarEl.style.color = "red";
+
+        let boldEl = document.querySelectorAll(".bold");
+        console.log(boldEl);
+        console.log(boldEl[0].innerText);
+        console.log(boldEl[1].innerText);
+
+
+
+        
+
+    </script>
+</body>
+
+</html>

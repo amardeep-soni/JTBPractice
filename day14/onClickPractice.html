@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="text">this is magical text</p>
+    <button onclick="changeColor()">change color</button>
+    <button onclick="changeBg()">change backround</button>
+    <button onclick="changeFont()">change font</button>
+
+
+    <script>
+        let textEl = document.getElementById("text");
+        function changeColor() {
+            console.log("changed color");
+            textEl.style.color = "red";
+            
+        }
+        function changeBg() {
+            console.log("changed backgournd");
+            textEl.style.backgroundColor = "blue";
+            textEl.style.color = "white";
+            
+        }
+        function changeFont() {
+            console.log("changed font");
+            
+            textEl.style.fontSize = "24px";
+        }
+    </script>
+</body>
+
+</html>
