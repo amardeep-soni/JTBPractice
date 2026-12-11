@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="text">welcome stranger</p>
+    <br>
+    <input type="text" placeholder="eneter first name" id="fName">
+    <input type="text" placeholder="enter last name" id="lName">
+    <br>
+    <br>
+    <button onclick="greet()">Greet</button>
+
+    <script>
+        function greet() {
+            console.log("greeting....");
+
+            let firstEl = document.getElementById("fName");
+            let lastEl = document.getElementById("lName");
+
+            let firstName = firstEl.value;
+            let lastName = lastEl.value;
+
+            let textEl = document.getElementById("text");            
+            textEl.innerText = `Welcome ${firstName} ${lastName}`;
+
+            firstEl.value = "";
+            lastEl.value = "";
+        }
+    </script>
+</body>
+
+</html>
