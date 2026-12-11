@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>fruits</h1>
+    <ol id="fruitList">
+        
+    </ol>
+
+
+    <script>
+        let fruits = ["grapes", "mango", "apple", "guava", "avacado",];
+
+        let fruitEl = document.getElementById("fruitList");
+        fruits.forEach(el => {
+            console.log(el);
+            
+            let liEl = document.createElement("li");
+            liEl.innerText = el;
+            fruitEl.append(liEl)
+        })
+    </script>
+</body>
+</html>

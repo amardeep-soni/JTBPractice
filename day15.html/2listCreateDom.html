@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>best fruits</h1>
+    <ul id="fruitList">
+        <li>Grapes</li>
+        <li>Mango</li>
+        <li>Banana</li>
+    </ul>
+
+    <script>
+        let liEl = document.createElement("li")
+        liEl.innerText = "Apple";
+        let liEl2 = document.createElement("li")
+        liEl2.innerText = "Pineapple";
+
+        let fruitEl = document.getElementById("fruitList");
+        fruitEl.append(liEl);
+        fruitEl.append(liEl2)
+    </script>
+</body>
+</html>

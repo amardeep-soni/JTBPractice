@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="text">this is text </p>
+
+    <script>
+        console.log("working");
+        let pEl = document.getElementById("text");
+        console.log(pEl);
+        
+        let bEl = document.createElement("b");
+        bEl.innerText = "You are bold";
+        console.log(bEl);
+        
+        pEl.append(bEl)
+
+    </script>
+</body>
+</html>
