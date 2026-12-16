@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading">this is heading</h1>
+
+    <script>
+        let h1El = document.getElementById("heading")
+        console.log("before timeout");
+        
+        setTimeout(() => {
+            console.log("i run after 5 sec");
+            
+            h1El.style.color = "blue";
+        }, 5000);
+        console.log("after timeout");
+    </script>
+</body>
+</html>

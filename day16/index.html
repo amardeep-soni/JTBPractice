@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #submitBtn{
+
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="nameBox">
+    <!-- <button onclick="nameSub()">submit</button> -->
+    <button id="submitBtn">submit</button>
+    <br>
+
+    <h1>Names list</h1>
+    <ol id="nameList">
+
+    </ol>
+
+
+    <script>
+        let submitBtnEl = document.getElementById("submitBtn");
+        submitBtnEl.addEventListener("click", nameSub);
+
+        function nameSub(){
+            console.log("button clied.");
+            let inpEl = document.getElementById("nameBox");
+            let name = inpEl.value;
+            console.log(name);           
+
+
+            let nameListEl = document.getElementById("nameList");
+            let liEl = document.createElement("li");
+            liEl.textContent = name;
+            nameListEl.append(liEl);
+
+            inpEl.value = "";
+        }
+    </script>
+</body>
+</html>
