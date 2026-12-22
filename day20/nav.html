@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .nav {
+            background-color: blue;
+            color: white;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            padding: 8px 16px;
+        }
+
+        .hero {
+            height: 90vh;
+            background-color: #f0f0f0;
+            padding: 8px;
+        }
+
+        .dark .nav {
+            background-color: rgb(24, 24, 93);
+        }
+
+        .dark .hero {
+            background-color: rgb(55, 55, 176);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav">
+        <a href="">home</a>
+        <a href="">about</a>
+        <a href="">contact</a>
+    </nav>
+    <div class="hero">
+        <h1>this is text</h1>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Atque velit esse laudantium sunt eveniet alias ad.
+            Est culpa magni minus.</p>
+        <button onclick="toggle()">toggle theme</button>
+    </div>
+
+    <script>
+        // setTimeout(() => {
+        //     document.getElementsByTagName("body")[0].classList.add("dark")
+        // }, 5000);
+        // setTimeout(() => {
+        //     document.getElementsByTagName("body")[0].classList.remove("dark")
+        // }, 10000);
+
+        function toggle() {
+            let theme = localStorage.getItem("theme");
+            if (theme == "dark") {
+                localStorage.setItem("theme", "light");
+                document.getElementsByTagName("body")[0].classList.remove("dark")
+
+            } else {
+                localStorage.setItem("theme", "dark");
+                document.getElementsByTagName("body")[0].classList.add("dark")
+            }
+        }
+    </script>
+</body>
+
+</html>

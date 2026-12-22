@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="inBox"><br><br>
+    <button onclick="sub()">ok</button>
+
+    <p id="text"></p>
+
+    <script>
+        function sub() {
+            let mess = document.getElementById("inBox").value;
+            localStorage.setItem("msg", mess); 
+            document.getElementById("text").textContent = mess;
+        }
+        document.getElementById("text").textContent = localStorage.getItem("msg")
+    </script>
+</body>
+</html>
