@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" id="username">
+    <button onclick="getDetails()">fetch details</button>
+
+    <h1>Details</h1>
+
+    <img src="" alt="" id="img" width="120">
+    <p id="name"></p>
+    <p id="reposCont"></p>
+
+    <script>
+        // getDetails();
+        async function getDetails() {
+            let username = document.getElementById("username").value;
+            let res = await fetch("https://api.github.com/users/" + username);
+            let result = await res.json();
+            console.log(result);
+         
+            document.getElementById("img").src = result.avatar_url;
+            document.getElementById("name").textContent = result.name;
+            document.getElementById("reposCont").textContent = result.public_repos;
+        }
+    </script>
+</body>
+</html>
