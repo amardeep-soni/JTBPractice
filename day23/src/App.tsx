@@ -6,6 +6,7 @@ import Header from "./Header";
 function App (){
   const name = "Amar";
   const age  = 22;
+  const isVisible = false;
 
   return (
     <>
@@ -13,6 +14,7 @@ function App (){
       <div className="hero">
         <h1>Welcome {name} !</h1>
         <h2>my age is {age+4 }</h2>
+        {isVisible ? "hello" : "asdf"}
       </div>
       <Footer />
     </>
