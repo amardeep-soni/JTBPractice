@@ -1,0 +1,22 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.nav{
+  background-color: red;
+  color: white;
+}
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero{
+  height: 90vh;
+  background: rgb(86, 8, 8);
+}
+.footer{
+  height: 40px;
+  background-color: black;
+}
