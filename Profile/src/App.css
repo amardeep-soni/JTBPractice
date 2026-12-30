@@ -6,10 +6,15 @@
 .nav{
   background-color: red;
   color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 16px;
 }
 .nav a {
   color: white;
   text-decoration: none;
+  display: inline-block;
+  padding: 0px 8px;
 }
 
 .hero{
@@ -17,6 +22,9 @@
   background: rgb(86, 8, 8);
 }
 .footer{
-  height: 40px;
+  /* height: 40px; */
+  color: white;
+  padding: 8px;
+  text-align: center;
   background-color: black;
 }
